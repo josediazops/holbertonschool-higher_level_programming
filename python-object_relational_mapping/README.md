@@ -31,6 +31,8 @@ This project connects Python with MySQL using MySQLdb for SQL queries and SQLAlc
 
 ## Files
 
-| Files | Description |
-|-------|-------------|
-| `0-select_states.py` | Python script that retrieves and lists all states from a MySQL database. |
+| Files                  | Description |
+| ---------------------- | ----------- |
+| `0-select_states.py`   | Python script that retrieves and lists all states from a MySQL database. |
+| `1-filter_states.py`   | Connects to a MySQL database and retrieves all states whose names begin with uppercase N, ordered by ascending state ID. |
+| `2-my_filter_states.py` | Connects to a MySQL database and retrieves the state matching a name provided as a command-line argument, ordered by ascending state ID. |
