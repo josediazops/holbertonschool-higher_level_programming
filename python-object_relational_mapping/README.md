@@ -49,3 +49,4 @@ This project explores database access in Python using MySQLdb for direct SQL que
 | `11-model_state_insert.py` | Adds the state Louisiana and prints its new id. |
 | `12-model_state_update_id_2.py` | Changes the name of the state with id 2 to New Mexico. |
 | `13-model_state_delete_a.py` | Deletes all `State` objects whose name contains the letter `a`. |
+| `14-model_city_fetch_by_state.py` | Lists all cities with their state names, sorted by city ID. |
