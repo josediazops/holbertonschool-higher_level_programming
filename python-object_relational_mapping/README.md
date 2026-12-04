@@ -38,3 +38,4 @@ This project explores database access in Python using MySQLdb for direct SQL que
 | `1-filter_states.py` | Lists states whose names begin with uppercase `N`, ordered by ascending state ID. |
 | `2-my_filter_states.py` | Retrieves a state by name from the database. |
 | `3-my_safe_filter_states.py` | Retrieves a state by name using parameterized SQL. |
+| `4-cities_by_state.py` | 
