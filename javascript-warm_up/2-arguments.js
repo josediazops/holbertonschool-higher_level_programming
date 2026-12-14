@@ -1,5 +1,9 @@
 #!/usr/bin/node
 const count = process.argv.length - 2;
-const label = count === 1 || count === 0 ? 'argument' : 'arguments';
-
-console.log(`${count} ${label}`);
+if (count === 0) {
+  console.log('No argument');
+} else if (count === 1) {
+  console.log('Argument found');
+} else {
+  console.log('Arguments found');
+}
